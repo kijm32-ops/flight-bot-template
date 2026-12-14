@@ -1,0 +1,64 @@
+# Session State
+
+Updated: <REQUIRED:DATE>
+
+## Execution profile
+
+ENVIRONMENT: <REQUIRED:HOME_WINDOWS|VPN_WINDOWS|MACBOOK|CLOUD|UNKNOWN>
+ROLE: <REQUIRED:CHAT|WORK|CODEX>
+EXECUTOR: <Codex|Claude Code|ChatGPT|Claude Chat|OTHER>
+PHASE: <REQUIRED:DISCOVER|ROUTE|PLAN|EXECUTE|VALIDATE|COMPLETE|BLOCKED>
+MODEL: <REQUIRED:ACTUAL_MODEL>
+REASONING: <REQUIRED:ACTUAL_REASONING|N/A_IF_UNOBSERVABLE>
+EXPECTED_USAGE: <REQUIRED:LOW|MEDIUM|HIGH|VERY_HIGH>
+FAST_MODE: OFF
+PROFILE_STATUS: <REQUIRED:READY|BLOCKED>
+PROFILE_FALLBACK: NONE
+COMPLEXITY: <REQUIRED:0-4>
+AMBIGUITY: <REQUIRED:0-4>
+RISK: <REQUIRED:0-4>
+SCOPE: <REQUIRED:0-4>
+WORKLOAD: <REQUIRED:0-4>
+ESCALATION_COUNT: 0
+
+## Current goal
+
+<REQUIRED:CURRENT_GOAL>
+
+## Current source state
+
+- <REQUIRED:STATE_ITEM>
+
+## Completed
+
+- 없음
+
+## Current task
+
+<REQUIRED:CURRENT_TASK>
+
+## Pending
+
+- <REQUIRED:PENDING_ITEM>
+
+## Known risks
+
+- 없음 또는 확인된 위험 기재
+
+## Last validated
+
+- <REQUIRED:VALIDATION_STATUS>
+
+## Handoff
+
+- Previous environment: 없음
+- Previous role: 없음
+- Next role: 없음
+- Reason: 없음
+- Exact resume point: 없음
+
+## Session log
+
+최근 5개 세션만 남긴다. 새 줄을 맨 위에 추가하고 오래된 줄은 지운다. 형식: `날짜 · EXECUTOR · 한 일 · 다음 할 일`
+
+- 없음
