@@ -1,0 +1,36 @@
+{
+  "hooks": {
+    "PostToolUse": [
+      {
+        "matcher": "WebSearch",
+        "hooks": [
+          {
+            "type": "command",
+            "command": "python3 \"$CLAUDE_PROJECT_DIR/.claude/hooks/web_search_guard.py\" || python \"$CLAUDE_PROJECT_DIR/.claude/hooks/web_search_guard.py\""
+          }
+        ]
+      }
+    ],
+    "Stop": [
+      {
+        "hooks": [
+          {
+            "type": "command",
+            "command": "python3 \"$CLAUDE_PROJECT_DIR/.claude/hooks/skill_candidate_hint.py\" || python \"$CLAUDE_PROJECT_DIR/.claude/hooks/skill_candidate_hint.py\""
+          }
+        ]
+      }
+    ],
+    "SessionStart": [
+      {
+        "matcher": "startup",
+        "hooks": [
+          {
+            "type": "command",
+            "command": "python3 \"$CLAUDE_PROJECT_DIR/.claude/hooks/harness_autoupdate.py\" || python \"$CLAUDE_PROJECT_DIR/.claude/hooks/harness_autoupdate.py\""
+          }
+        ]
+      }
+    ]
+  }
+}
